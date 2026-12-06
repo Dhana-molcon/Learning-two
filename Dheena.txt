@@ -1,2 +1,2 @@
 value: 95
-value1: 29
+value1: 7

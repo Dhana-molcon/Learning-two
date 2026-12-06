@@ -1,2 +1,2 @@
-value:9
-value1: 9
+value:7
+value1: 7
